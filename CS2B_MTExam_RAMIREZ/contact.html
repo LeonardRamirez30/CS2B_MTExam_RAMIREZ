@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Ilocos Sur</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <h1>I ❤️ Vigan - Contact Us</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="contact.html" class="active">Contact Us</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h2>We'd Love to Hear From You</h2>
+    <p>Have questions about Vigan? Reach out to us through the form below or visit us in person.</p>
+  </section>
+
+  <main class="content">
+    <!-- MAIN SECTION -->
+    <section class="contact-section">
+      <!-- Contact Us Banner -->
+      <div class="banner">
+        <h2>📞 Contact Us</h2>
+        <p>Get in touch with us by filling out the form below.</p>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="form-container">
+        <form id="contactForm">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="title">Subject/Title</label>
+          <input type="text" id="title" name="title" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+
+      <!-- Map + Local Info -->
+      <div class="map-container">
+        <h2>📍 Our Location</h2>
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3910.0376714932085!2d120.388!3d17.574!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x338e6f17a7df8c0f%3A0x70b4eb9b7e8a2b89!2sVigan%20City%2C%20Ilocos%20Sur!5e0!3m2!1sen!2sph!4v1695130000000!5m2!1sen!2sph" 
+          width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+
+        <div class="local-info">
+          <p><strong>Address:</strong> Vigan City, Ilocos Sur, Philippines</p>
+          <p><strong>Phone:</strong> +63 912 345 6789</p>
+          <p><strong>Email:</strong> @ilovevigan.com</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ASIDE -->
+    <aside class="profile">
+      <img src="assets/img/profile.jpg" alt="Your Portrait Photo">
+      <h3>Leonard Ramirez</h3>
+      <p><strong>Student | Web Developer</strong></p>
+      <hr>
+      <p><strong>Email:</strong> leonard@gmail.com</p>
+      <p><strong>Phone:</strong> +63 987 654 3210</p>
+      <p><strong>Facebook:</strong> fb.com/leonard</p>
+    </aside>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 I Love Vigan</p>
+  </footer>
+</body>
+</html>
